@@ -1,0 +1,356 @@
+{
+  "builder_sha256": "33a6a7e1995fc7ff773dd94ebf08e174024cd58687ff94d32596e200aabb3bbf",
+  "citation": "New, Pallier, Schalchli, Bourgin & Gimenes (2026). Lexique 4. Behavior Research Methods 58(5): 140.",
+  "elidable_schwa_entries": 30910,
+  "elidable_schwa_symbols": 32874,
+  "entries": 189863,
+  "helpers_sha256": "279cadf1c6ba88c1b404c571550b5ea2caf7d6fce55815f5f5fa7ef048fdfa70",
+  "legacy_mapping_disagreements": {
+    "3": 1
+  },
+  "license": "CC BY-SA 4.0",
+  "maximum_frequency_ties": 610,
+  "multiple_entry_spellings": 17130,
+  "nonstandard_3_policy": "Official decoding preserves source literal 3; counting retains it as schwa in A/B for compatibility. relish is a declared source anomaly, not a corrected IPA claim.",
+  "post_fix_ipa_mismatch_entries": [],
+  "release": "4.1",
+  "schwa_policy": "A keeps every vowel; B deletes only °, keeps 2 (/ø/, including nonelidable schwa); remove ° from supplied syllables only if every remaining segment has one nucleus and concatenation matches; otherwise segmentation unset",
+  "selection_policy": "descending Decimal frequency; ascending (POS, phon, ipa, lemma, syllabification, syllable-number string, original spelling, original frequency string)",
+  "sha256": "1703394262f6dd0109e278b9cb3abc6278ff971b785b9bf5ba8020ab2b790cc4",
+  "source": "Lexique 4.1, supplied public Lexique4.1.tsv",
+  "source_anomalies": [
+    {
+      "frequency": "0.013",
+      "ipa": "ɲɔM",
+      "lemma": "m",
+      "phon": "NOM",
+      "pos": "s",
+      "syll": "NOM",
+      "syll_nb": "1",
+      "word": "feeder"
+    },
+    {
+      "frequency": "0.066",
+      "ipa": "ʁɑ̃seJɔ̃",
+      "lemma": "renseigner",
+      "phon": "R@seJ§",
+      "pos": "VER",
+      "syll": "R@-seJ§",
+      "syll_nb": "2",
+      "word": "renseignons"
+    },
+    {
+      "frequency": "0.041",
+      "ipa": "kɔ̃tʁɛJɑ̃",
+      "lemma": "contraignant",
+      "phon": "k§tREJ@",
+      "pos": "ADJ",
+      "syll": "k§-tREJ@",
+      "syll_nb": "2",
+      "word": "contraignants"
+    },
+    {
+      "frequency": "0.022",
+      "ipa": "ɛ̃sinHɔ̃",
+      "lemma": "insinuer",
+      "phon": "5sinH§",
+      "pos": "VER",
+      "syll": "5-sinH§",
+      "syll_nb": "2",
+      "word": "insinuons"
+    },
+    {
+      "frequency": "0.070",
+      "ipa": "ʁ3liʃ",
+      "lemma": "relish",
+      "phon": "R3liS",
+      "pos": "NOM",
+      "syll": "R3-liS",
+      "syll_nb": "2",
+      "word": "relish"
+    },
+    {
+      "frequency": "0.006",
+      "ipa": "Ajwɛj",
+      "lemma": "highways",
+      "phon": "AjwEj",
+      "pos": "NOM",
+      "syll": "AjwEj",
+      "syll_nb": "1",
+      "word": "highways"
+    },
+    {
+      "frequency": "0.041",
+      "ipa": "ɑ̃tʁətHɔ̃",
+      "lemma": "entretuer",
+      "phon": "@tR°tH§",
+      "pos": "VER",
+      "syll": "@-tR°tH§",
+      "syll_nb": "2",
+      "word": "entretuons"
+    },
+    {
+      "frequency": "0.038",
+      "ipa": "akɔ̃paJɑ̃",
+      "lemma": "accompagnant",
+      "phon": "ak§paJ@",
+      "pos": "ADJ",
+      "syll": "a-k§-paJ@",
+      "syll_nb": "3",
+      "word": "accompagnants"
+    },
+    {
+      "frequency": "0.006",
+      "ipa": "ɛ̃pʁeJɔ̃",
+      "lemma": "imprégner",
+      "phon": "5pReJ§",
+      "pos": "VER",
+      "syll": "5-pReJ§",
+      "syll_nb": "2",
+      "word": "imprégnons"
+    },
+    {
+      "frequency": "0.022",
+      "ipa": "akɔ̃paJɑ̃t",
+      "lemma": "accompagnant",
+      "phon": "ak§paJ@t",
+      "pos": "ADJ",
+      "syll": "a-k§-paJ@t",
+      "syll_nb": "3",
+      "word": "accompagnante"
+    },
+    {
+      "frequency": "0.006",
+      "ipa": "dɔ̃ʒHa",
+      "lemma": "donjuan",
+      "phon": "d§ZHa",
+      "pos": "NOM",
+      "syll": "d§ZHa",
+      "syll_nb": "1",
+      "word": "donjuan"
+    },
+    {
+      "frequency": "0.462",
+      "ipa": "diz-\\ɥit",
+      "lemma": "dix-huit",
+      "phon": "diz-\\8it",
+      "pos": "NOM",
+      "syll": "diz-\\8it",
+      "syll_nb": "1",
+      "word": "dix-huit"
+    },
+    {
+      "frequency": "0.139",
+      "ipa": "ʒysk-\\a",
+      "lemma": "jusqu'à",
+      "phon": "Zysk-\\a",
+      "pos": "NOM",
+      "syll": "Zysk-\\a",
+      "syll_nb": "1",
+      "word": "jusqu'à"
+    },
+    {
+      "frequency": "0.070",
+      "ipa": "ɑ̃fʁɛJɔ̃",
+      "lemma": "enfreindre",
+      "phon": "@fREJ§",
+      "pos": "VER",
+      "syll": "@-fREJ§",
+      "syll_nb": "2",
+      "word": "enfreignons"
+    },
+    {
+      "frequency": "0.019",
+      "ipa": "bAj",
+      "lemma": "bye",
+      "phon": "bAj",
+      "pos": "NOM",
+      "syll": "bAj",
+      "syll_nb": "1",
+      "word": "bye"
+    },
+    {
+      "frequency": "0.165",
+      "ipa": "Kʁɔw",
+      "lemma": "crow",
+      "phon": "KROw",
+      "pos": "ADJ",
+      "syll": "KROw",
+      "syll_nb": "1",
+      "word": "crow"
+    },
+    {
+      "frequency": "0.003",
+      "ipa": "tʁɑ̃t-\\ɥit",
+      "lemma": "trente-huit",
+      "phon": "tR@t-\\8it",
+      "pos": "NOM",
+      "syll": "tR@t-\\8it",
+      "syll_nb": "1",
+      "word": "trente-huit"
+    }
+  ],
+  "source_sha256": "f112ad487334c8ab702e6b95cf08110b2ac534d1896e1643f9c669f91a139a84",
+  "spellings": 170783,
+  "symbol_inventory": {
+    " ": {
+      " ": 4
+    },
+    "'": {
+      "'": 8
+    },
+    "-": {
+      "-": 3
+    },
+    "1": {
+      "œ̃": 128
+    },
+    "2": {
+      "ø": 5289
+    },
+    "3": {
+      "3": 1
+    },
+    "5": {
+      "ɛ̃": 12837
+    },
+    "8": {
+      "ɥ": 3540
+    },
+    "9": {
+      "œ": 6618
+    },
+    ":": {
+      ":": 22
+    },
+    "@": {
+      "ɑ̃": 36850
+    },
+    "A": {
+      "A": 2
+    },
+    "E": {
+      "ɛ": 57160
+    },
+    "G": {
+      "ŋ": 313
+    },
+    "H": {
+      "H": 3
+    },
+    "J": {
+      "J": 6
+    },
+    "K": {
+      "K": 1
+    },
+    "M": {
+      "M": 1
+    },
+    "N": {
+      "ɲ": 2447
+    },
+    "O": {
+      "ɔ": 30560
+    },
+    "R": {
+      "ʁ": 137768
+    },
+    "S": {
+      "ʃ": 11586
+    },
+    "Z": {
+      "ʒ": 14401
+    },
+    "\\": {
+      "\\": 3
+    },
+    "a": {
+      "a": 99985
+    },
+    "b": {
+      "b": 25172
+    },
+    "c": {
+      "c": 23
+    },
+    "d": {
+      "d": 38677
+    },
+    "e": {
+      "e": 92229
+    },
+    "f": {
+      "f": 23436
+    },
+    "g": {
+      "g": 15918
+    },
+    "h": {
+      "h": 10
+    },
+    "i": {
+      "i": 89663
+    },
+    "j": {
+      "j": 33527
+    },
+    "k": {
+      "k": 55912
+    },
+    "l": {
+      "l": 55733
+    },
+    "m": {
+      "m": 36190
+    },
+    "n": {
+      "n": 35564
+    },
+    "o": {
+      "o": 31268
+    },
+    "p": {
+      "p": 41889
+    },
+    "r": {
+      "r": 9
+    },
+    "s": {
+      "s": 66899
+    },
+    "t": {
+      "t": 79766
+    },
+    "u": {
+      "u": 14856
+    },
+    "v": {
+      "v": 18703
+    },
+    "w": {
+      "w": 6749
+    },
+    "x": {
+      "x": 7
+    },
+    "y": {
+      "y": 24316
+    },
+    "z": {
+      "z": 22264
+    },
+    "§": {
+      "ɔ̃": 25227
+    },
+    "°": {
+      "ə": 32874
+    },
+    "ç": {
+      "ç": 1
+    },
+    "é": {
+      "é": 1
+    }
+  }
+}

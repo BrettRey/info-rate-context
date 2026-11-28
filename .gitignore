@@ -1,0 +1,16 @@
+/data/
+/.venv/
+/.venv-attacut/
+/entropy-fir/
+/results/stage1/
+/results/stage2/manifest/
+/results/stage2/logs/
+/results/stage2/mojibake/
+/resources/lexique/
+/resources/fra_lexique.tsv
+/resources/ita_hiatus.tsv
+/resources/cmn_erhua.tsv
+/resources/cat_function_words*.tsv
+__pycache__/
+*.py[cod]
+.DS_Store

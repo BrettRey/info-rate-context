@@ -1,0 +1,252 @@
+{
+  "schema": "production-corpora-v1",
+  "entries": [
+    {
+      "run": "main",
+      "language": "CAT",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/CAT.tsv.gz",
+      "sha256": "9e3212629b303ec60544a257dee4260734f72ce7b5212673dd69d3df984e8ba6"
+    },
+    {
+      "run": "main",
+      "language": "CMN",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/CMN.tsv.gz",
+      "sha256": "5ff9bcd7ca6661973c342937b6772152d78034f9efaeb7def4153799eabff29c"
+    },
+    {
+      "run": "main",
+      "language": "DEU",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/DEU.tsv.gz",
+      "sha256": "5ce10c1ddb42957d2aa179432b03e286508c82045f24f011d6abc3091ff8d863"
+    },
+    {
+      "run": "main",
+      "language": "ENG",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/ENG.tsv.gz",
+      "sha256": "ea11149240562b6c2da9734f6886044d07b7349eadbebd4c5e41e40836b5388e"
+    },
+    {
+      "run": "main",
+      "language": "EUS",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/EUS.tsv.gz",
+      "sha256": "247cecb49ebdb14a4cfeb1772f30bce9b0b5604e60228e6bddb1cedd1692e1a0"
+    },
+    {
+      "run": "main",
+      "language": "FIN",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/FIN.tsv.gz",
+      "sha256": "21ea29da7305ceadbcd92d8eb7d637f406fcd532139c9b606aef9f167d20f328"
+    },
+    {
+      "run": "main",
+      "language": "FRA",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/FRA.tsv.gz",
+      "sha256": "146832d09d139cf075acd24b57d84398cd4f338ac02e16708168528dd5fed084"
+    },
+    {
+      "run": "main",
+      "language": "HUN",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/HUN.tsv.gz",
+      "sha256": "4fc56926966e0a1817352e372ee827c6a411fdf4eb2df8a27c4cfbe437daeef0"
+    },
+    {
+      "run": "main",
+      "language": "ITA",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/ITA.tsv.gz",
+      "sha256": "5f25a3644332eecead13dcc161ae75a423ee1c9792de04f15cb77ad0eedc6fc0"
+    },
+    {
+      "run": "main",
+      "language": "JPN",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/JPN.tsv.gz",
+      "sha256": "7bc89095f9e21fcb8e1ce1e4ee842164c142af1f386edd27dae49c916369a31b"
+    },
+    {
+      "run": "main",
+      "language": "KOR",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/KOR.tsv.gz",
+      "sha256": "36661e1ebe73b1b8157bb00f62aa289754e56878e268942c0e8907046ec98ff0"
+    },
+    {
+      "run": "main",
+      "language": "SPA",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/SPA.tsv.gz",
+      "sha256": "d45e458375ee66cdb41f968d0fd177547c22a7718a905e9605c03a0e3e33dc26"
+    },
+    {
+      "run": "main",
+      "language": "SRP",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/SRP.tsv.gz",
+      "sha256": "1ff252d8ae9d82e5847dd184e6d442d8a463a3ae29b5afb139db0c669df3b7e5"
+    },
+    {
+      "run": "main",
+      "language": "THA",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/THA.tsv.gz",
+      "sha256": "c37e9a202507af71c8c56635e79b039d3e6d6aadeeb0bc114f0487b32c09f7ef"
+    },
+    {
+      "run": "main",
+      "language": "TUR",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/TUR.tsv.gz",
+      "sha256": "791093f6d67246e2c84685a268992b226ff0105c05057ef3e624f3097b647578"
+    },
+    {
+      "run": "main",
+      "language": "VIE",
+      "kind": "subtitles",
+      "path": "data/raw/opensubtitles/VIE.tsv.gz",
+      "sha256": "9f24601d1c27fb7969cf835ec43de8316c54f8109d11ea423c990e6110fb8d1b"
+    },
+    {
+      "run": "main",
+      "language": "YUE",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/YUE.tsv.gz",
+      "sha256": "4561368654ea42bcf7f51ef9d778c04f4a71d8ffe112e2762978545f777f8344"
+    },
+    {
+      "run": "wikipedia",
+      "language": "CAT",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/CAT.tsv.gz",
+      "sha256": "4a60b5080fa19fab1bec3ffcc62616870a58950e0bb89f3b874479a31254521d"
+    },
+    {
+      "run": "wikipedia",
+      "language": "CMN",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/CMN.tsv.gz",
+      "sha256": "3845f43faea7a9c1b0f10e3daef0432e778c1d9f458409207b4c6a357c338a94"
+    },
+    {
+      "run": "wikipedia",
+      "language": "DEU",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/DEU.tsv.gz",
+      "sha256": "0159b2cfdc18011d5520b6d93ba43eba274b2e0164375e1fb56b0cfcc0aae7a4"
+    },
+    {
+      "run": "wikipedia",
+      "language": "ENG",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/ENG.tsv.gz",
+      "sha256": "ee268c0a3a9d3c79efac340d851fc2643536e0cbcd0e1e25551732dadd15a932"
+    },
+    {
+      "run": "wikipedia",
+      "language": "EUS",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/EUS.tsv.gz",
+      "sha256": "a778ddc31c79aade7fee9e23727af4268eaf74169a024e7790d2071e855ae987"
+    },
+    {
+      "run": "wikipedia",
+      "language": "FIN",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/FIN.tsv.gz",
+      "sha256": "932cf22ff3e14e9b0355b1b9b6b456ea37a0d7f16b9f22940aab4b4048c03e37"
+    },
+    {
+      "run": "wikipedia",
+      "language": "FRA",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/FRA.tsv.gz",
+      "sha256": "a7a08d87f81969f6a4d6f2e7664b545505679c4c85bdde35b3bc2c9f90dd6747"
+    },
+    {
+      "run": "wikipedia",
+      "language": "HUN",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/HUN.tsv.gz",
+      "sha256": "bab92f06de7ac620bc3d7ac24be5eab20b178872fe5c070a92bfe1cb3ccda81e"
+    },
+    {
+      "run": "wikipedia",
+      "language": "ITA",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/ITA.tsv.gz",
+      "sha256": "671737bfae2db30c51cc033ceb0915d5dc40f2cfe78697aef6594070f6889b05"
+    },
+    {
+      "run": "wikipedia",
+      "language": "JPN",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/JPN.tsv.gz",
+      "sha256": "22bdc876ee7e81c392e6b152463adac590701b5ea81020d3ed39edbf78a521ce"
+    },
+    {
+      "run": "wikipedia",
+      "language": "KOR",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/KOR.tsv.gz",
+      "sha256": "4350181cb37026aa45d1c08f0b7019b0de0b8ae571b0ecfa22e88ec812fa1917"
+    },
+    {
+      "run": "wikipedia",
+      "language": "SPA",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/SPA.tsv.gz",
+      "sha256": "694df197490b4e3a5c6f0ea3e7c8f6df3201f6ba913ddfd810021a9668315ad6"
+    },
+    {
+      "run": "wikipedia",
+      "language": "SRP",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/SRP.tsv.gz",
+      "sha256": "d29f6ceede7a4d5f1f65f5b3f30be603babb99abb96a5bb867c4346847560f1f"
+    },
+    {
+      "run": "wikipedia",
+      "language": "THA",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/THA.tsv.gz",
+      "sha256": "8d67eec23d2b2a8d9a15d783aab42f64be024b06f6e6a26119f781e720ba375d",
+      "thai_prose_lines": "80"
+    },
+    {
+      "run": "wikipedia",
+      "language": "THA",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/THA-p150.tsv.gz",
+      "sha256": "de6a0287d3da5000d0333633819a9d8ccb7715699688844105f569784a44b856",
+      "thai_prose_lines": "150"
+    },
+    {
+      "run": "wikipedia",
+      "language": "TUR",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/TUR.tsv.gz",
+      "sha256": "6ce02c69c7120c64ba50e0f7c315b55c963f72c8095cb6538f6f4cae829bb27f"
+    },
+    {
+      "run": "wikipedia",
+      "language": "VIE",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/VIE.tsv.gz",
+      "sha256": "9b515666ddd799bb17abc1faa71fd85adc643400bf028dbb1862eda80187784f"
+    },
+    {
+      "run": "wikipedia",
+      "language": "YUE",
+      "kind": "wikipedia",
+      "path": "data/raw/wikipedia/YUE.tsv.gz",
+      "sha256": "4561368654ea42bcf7f51ef9d778c04f4a71d8ffe112e2762978545f777f8344"
+    }
+  ]
+}

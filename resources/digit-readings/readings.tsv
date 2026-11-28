@@ -1,0 +1,193 @@
+id	language	text	offset	token	reading	kind	source	confidence	note
+CAT-O3-244	CAT	O3	244	93 0762 584	noranta-tres zero set sis dos cinc vuit quatre	phone	knowledge	medium	Area code as a cardinal; remaining digits separately, preserving the initial zero. Pair/triplet grouping also occurs.
+CAT-O4-127	CAT	O4	127	2	dos	terminal	library	high	Number label, with implicit número; not the feminine count dues.
+CAT-O4-158	CAT	O4	158	6:15	sis i quinze	time	knowledge	medium	Hour-and-minute schedule reading fits printed a les; sis i quart also occurs.
+CAT-O4-203	CAT	O4	203	7:50	set i cinquanta	time	knowledge	medium	Same hour-and-minute convention; vuit menys deu is another reading.
+CAT-O4-409	CAT	O4	409	5:30	cinc i trenta	time	knowledge	medium	Same hour-and-minute convention; cinc i mitja is another reading.
+CAT-O6-208	CAT	O6	208	3	tres	count	library	high	
+CAT-O8-211	CAT	O8	211	13	tretze	date	library	high	
+CAT-P0-144	CAT	P0	144	9	nou	time	library	high	
+CAT-P0-157	CAT	P0	157	5	cinc	time	library	high	
+CAT-P3-259	CAT	P3	259	25	vint-i-cinc	address	library	high	
+CAT-P3-296	CAT	P3	296	23	vint-i-tres	date	library	high	
+CMN-O3-47	CMN	O3	47	762	七六二	phone	knowledge	high	Separate telephone digits, not 七百六十二.
+CMN-O3-51	CMN	O3	51	854	八五四	phone	knowledge	high	Separate telephone digits, not 八百五十四.
+CMN-O4-23	CMN	O4	23	6	六	time	knowledge	high	
+CMN-O4-25	CMN	O4	25	15	十五	time	knowledge	high	Printed 点 already supplies the hour separator; 分 may be omitted.
+CMN-O4-34	CMN	O4	34	3	三	terminal	knowledge	high	
+CMN-O4-44	CMN	O4	44	7	七	time	knowledge	high	
+CMN-O4-46	CMN	O4	46	50	五十	time	knowledge	high	Minutes as a cardinal; not separate digits 五零.
+CMN-O4-79	CMN	O4	79	5	五	time	knowledge	high	
+CMN-O6-45	CMN	O6	45	3	三	count	knowledge	high	
+CMN-O8-15	CMN	O8	15	3	三	count	knowledge	high	
+CMN-O8-33	CMN	O8	33	13	十三	date	knowledge	high	
+CMN-P0-66	CMN	P0	66	9	九	time	knowledge	high	
+CMN-P0-71	CMN	P0	71	5	五	time	knowledge	high	
+CMN-P2-10	CMN	P2	10	16	十六	address	knowledge	high	
+CMN-P3-12	CMN	P3	12	10	十	count	knowledge	high	
+CMN-P3-20	CMN	P3	20	5	五	count	knowledge	high	
+CMN-P3-47	CMN	P3	47	16	十六	address	knowledge	high	
+CMN-P3-63	CMN	P3	63	12	十二	date	knowledge	high	
+CMN-P3-66	CMN	P3	66	23	二十三	date	knowledge	high	
+ENG-O3-198	ENG	O3	198	762 584	seven six two five eight four	phone	knowledge	high	Telephone digits, rather than two hundred-number cardinals.
+ENG-O4-112	ENG	O4	112	4	four	terminal	library	high	
+ENG-O4-117	ENG	O4	117	6.15	six fifteen	time	knowledge	high	Scheduled times use hour then minutes; quarter past six is also possible.
+ENG-O4-157	ENG	O4	157	7.50	seven fifty	time	knowledge	high	Same convention; ten to eight is also possible.
+ENG-O4-274	ENG	O4	274	5.30	five thirty	time	knowledge	high	Same convention; half past five is also possible.
+ENG-O6-74	ENG	O6	74	63	sixty-three	address	library	high	
+ENG-O6-184	ENG	O6	184	3	three	count	library	high	
+ENG-O8-179	ENG	O8	179	13th	thirteenth	date	knowledge	high	Ordinal; the is already printed.
+ENG-O9-89	ENG	O9	89	NW1	en double-u one	address	knowledge	high	Postcode letter names and digit; not northwest one.
+ENG-P0-148	ENG	P0	148	9am	nine ay em	time	knowledge	high	Spoken letter names for am; nine in the morning is also possible.
+ENG-P0-155	ENG	P0	155	5pm	five pee em	time	knowledge	high	Spoken letter names for pm; five in the afternoon is also possible.
+ENG-P3-207	ENG	P3	207	16	sixteen	address	library	high	
+ENG-P3-262	ENG	P3	262	23rd	the twenty-third of	date	knowledge	medium	Ordinary British date expansion supplies the and of; twenty-third December is also possible.
+EUS-O3-165	EUS	O3	165	762 584	zazpi sei bi bost zortzi lau	phone	knowledge	medium	Separate telephone digits; cardinal grouping also occurs.
+EUS-O4-88	EUS	O4	88	6:15etan	seiak eta laurdenetan	time	knowledge	medium	Idiomatic quarter-hour reading with locative ending; digital seiak eta hamabostetan is also possible.
+EUS-O4-167	EUS	O4	167	7:50ean	zortziak hamar gutxitan	time	knowledge	medium	Idiomatic ten-to-eight reading; digital zazpiak eta berrogeita hamarrean is also possible.
+EUS-O4-270	EUS	O4	270	5:30etarako	bost eta erdietarako	time	knowledge	medium	Half past five with deadline ending; digital bostak eta hogeita hamarretarako is also possible.
+EUS-O6-100	EUS	O6	100	21etik	hogeita batetik	address	knowledge	high	Ablative -etik included.
+EUS-O6-201	EUS	O6	201	3	hiru	count	knowledge	high	
+EUS-O8-152	EUS	O8	152	13an	hamahiruan	date	knowledge	high	Day-of-month cardinal with -an.
+EUS-P0-150	EUS	P0	150	5etatik	bostetatik	time	knowledge	high	Hour with ablative -etatik; retain the printed five, despite the unusual meeting hours.
+EUS-P0-158	EUS	P0	158	9etara	bederatzietara	time	knowledge	high	Hour with allative -etara.
+EUS-P2-33	EUS	P2	33	12ra	hamabira	address	knowledge	high	Allative -ra included.
+EUS-P3-173	EUS	P3	173	16	hamasei	address	knowledge	high	
+EUS-P3-188	EUS	P3	188	23an	hogeita hiruan	date	knowledge	high	Day-of-month cardinal with -an.
+FIN-O3-187	FIN	O3	187	762 584	seitsemän kuusi kaksi viisi kahdeksan neljä	phone	knowledge	medium	Separate telephone digits; full triplet cardinals also occur.
+FIN-O4-97	FIN	O4	97	4:ään	neljään	terminal	knowledge	high	Illative ending in 4:ään included.
+FIN-O4-109	FIN	O4	109	6:15	kuusi viisitoista	time	knowledge	medium	Digital schedule reading; varttia yli kuusi is also possible.
+FIN-O4-143	FIN	O4	143	7:50	seitsemän viisikymmentä	time	knowledge	medium	Same digital convention; kymmentä vaille kahdeksan is also possible.
+FIN-O4-308	FIN	O4	308	5:30	viisi kolmekymmentä	time	knowledge	medium	Same digital convention; puoli kuusi is also possible.
+FIN-O6-81	FIN	O6	81	63:sta	kuudestakymmenestäkolmesta	address	knowledge	high	Elative case inflects all parts of the compound.
+FIN-O6-179	FIN	O6	179	3	kolme	count	library	high	
+FIN-O8-164	FIN	O8	164	13	kolmastoista	date	unsure	low	Ordinal retaining printed päivä; standard kolmantenatoista päivänä would also require changing the following word.
+FIN-P3-205	FIN	P3	205	16	kuusitoista	address	library	high	
+FIN-P3-236	FIN	P3	236	23	kahdenteenkymmenenteenkolmanteen	date	knowledge	medium	Deadline mennessä favours the illative ordinal; a bare date-name reading also occurs.
+FRA-O3-216	FRA	O3	216	762 584	sept cent soixante-deux cinq cent quatre-vingt-quatre	phone	knowledge	medium	Changed on 2026-10-11 by the blind check (adjudicated: took second (qwen)); first writer's reading was: soixante-seize vingt-cinq quatre-vingt-quatre. Regrouped into customary telephone pairs; reading the printed triplets as cardinals or separate digits is also possible.
+FRA-O4-122	FRA	O4	122	2	deux	terminal	library	high	
+FRA-O4-138	FRA	O4	138	6	six	time	library	high	
+FRA-O4-147	FRA	O4	147	15	quinze	time	library	high	Minutes as printed; et quart is also possible.
+FRA-O4-182	FRA	O4	182	7	sept	time	library	high	
+FRA-O4-191	FRA	O4	191	50	cinquante	time	library	high	
+FRA-O4-316	FRA	O4	316	5	cinq	time	library	high	
+FRA-O6-235	FRA	O6	235	3	trois	count	library	high	
+FRA-O8-93	FRA	O8	93	3	trois	count	library	high	
+FRA-O8-185	FRA	O8	185	13	treize	date	library	high	
+FRA-P0-172	FRA	P0	172	9	neuf	time	library	high	
+FRA-P0-183	FRA	P0	183	17	dix-sept	time	library	high	
+FRA-P2-25	FRA	P2	25	16	seize	address	library	high	
+FRA-P3-220	FRA	P3	220	16	seize	address	library	high	
+FRA-P3-285	FRA	P3	285	23	vingt-trois	date	library	high	
+HUN-O3-176	HUN	O3	176	762 584-es	hétszázhatvankettő ötszáznyolcvannégyes	phone	knowledge	medium	Printed triplets as cardinals, with final adjectival -es; digit-by-digit reading also occurs.
+HUN-O4-101	HUN	O4	101	2-es	kettes	terminal	knowledge	high	Number-label adjective; kettő cannot simply take -es unchanged.
+HUN-O4-139	HUN	O4	139	6	hat	time	library	high	
+HUN-O4-141	HUN	O4	141	óra15	óra tizenöt	time	knowledge	high	The token includes óra; restore the missing space.
+HUN-O4-173	HUN	O4	173	7	hét	time	library	high	
+HUN-O4-179	HUN	O4	179	50	ötven	time	library	high	
+HUN-O4-328	HUN	O4	328	5	öt	time	library	high	
+HUN-O4-334	HUN	O4	334	30	harminc	time	library	high	
+HUN-O6-79	HUN	O6	79	63-ból	hatvanháromból	address	knowledge	high	Elative -ból included.
+HUN-O8-124	HUN	O8	124	13-án	tizenharmadikán	date	knowledge	high	Date ordinal with -án; not cardinal tizenháromán.
+HUN-P3-51	HUN	P3	51	10	tíz	count	library	high	
+HUN-P3-85	HUN	P3	85	5	öt	count	library	high	
+HUN-P3-113	HUN	P3	113	3	három	count	library	high	
+HUN-P3-207	HUN	P3	207	31	harmincegy	address	library	high	
+HUN-P3-252	HUN	P3	252	23-ára	huszonharmadikára	date	knowledge	high	Date ordinal with deadline -ára.
+ITA-O6-97	ITA	O6	97	53	cinquantatré	address	library	high	
+ITA-O6-185	ITA	O6	185	3	tre	count	library	high	
+ITA-O8-132	ITA	O8	132	13	tredici	date	library	high	
+ITA-P0-154	ITA	P0	154	9	nove	time	library	high	
+ITA-P0-161	ITA	P0	161	5	cinque	time	library	high	
+ITA-P3-200	ITA	P3	200	29	ventinove	address	library	high	
+ITA-P3-236	ITA	P3	236	23	ventitré	date	library	high	
+JPN-O2-88	JPN	O2	88	２	に	count	knowledge	high	
+JPN-O3-92	JPN	O3	92	76	ななろく	phone	knowledge	high	Separate digits; telephone seven is なな, not usually しち.
+JPN-O3-95	JPN	O3	95	2584	にーごーはちよん	phone	knowledge	high	Brett, 2026-10-11 (adopting the external review): lengthened digit-string form (a long vowel is one vowel of two moras; the counter attaches ー to its syllable) (was token '2584', reading 'にごはちよん'). Separate digits; four is よん. Lengthened にい and ごお also occur.
+JPN-O4-36	JPN	O4	36	6	ろく	time	knowledge	high	
+JPN-O4-38	JPN	O4	38	15	じゅうご	time	knowledge	high	
+JPN-O4-47	JPN	O4	47	２	に	terminal	knowledge	high	
+JPN-O4-79	JPN	O4	79	7	しち	time	knowledge	high	Conventional しちじ; ななじ is also used for clarity.
+JPN-O4-81	JPN	O4	81	50	ごじゅっ	time	knowledge	high	Whole 50分 is ごじゅっぷん; printed 分 supplies ぷん. ごじっぷん also occurs.
+JPN-O4-125	JPN	O4	125	5	ご	time	knowledge	high	
+JPN-O6-30	JPN	O6	30	63	ろくじゅうさん	address	knowledge	high	
+JPN-O6-95	JPN	O6	95	3	さん	count	knowledge	high	
+JPN-O8-28	JPN	O8	28	3	さん	count	knowledge	high	
+JPN-O8-61	JPN	O8	61	13	じゅうさん	date	knowledge	high	
+JPN-O8-75	JPN	O8	75	1	いっ	count	knowledge	high	Whole 1週間 is いっしゅうかん; printed 週間 supplies しゅうかん.
+JPN-P0-84	JPN	P0	84	4	よっ	count	knowledge	high	Whole 4日間 is よっかかん; printed 日間 supplies かかん, so よん is inappropriate.
+JPN-P0-93	JPN	P0	93	9	く	time	knowledge	high	Conventional くじ, not きゅうじ.
+JPN-P0-99	JPN	P0	99	5	ご	time	knowledge	high	
+JPN-P2-14	JPN	P2	14	16	じゅうろく	address	knowledge	high	
+JPN-P3-37	JPN	P3	37	10	じゅっ	count	knowledge	medium	Whole 10箱 is じゅっぱこ; printed 箱 supplies ぱこ. じっぱこ is also standard.
+JPN-P3-52	JPN	P3	52	5	ご	count	knowledge	high	
+JPN-P3-55	JPN	P3	55	L	エル	letter	knowledge	high	Letter name, not the expanded adjective ラージ.
+JPN-P3-69	JPN	P3	69	3	さん	count	knowledge	high	
+JPN-P3-90	JPN	P3	90	16	じゅうろく	address	knowledge	high	
+JPN-P3-105	JPN	P3	105	12	じゅうに	date	knowledge	high	
+JPN-P3-108	JPN	P3	108	23	にじゅうさん	date	knowledge	high	
+KOR-O2-102	KOR	O2	102	2주	이 주	count	knowledge	medium	Sino-Korean week count; native 두 주 is also common.
+KOR-O3-101	KOR	O3	101	762-584로	칠 육 이 오 팔 사로	phone	knowledge	high	Separate digits; final 로 included.
+KOR-O4-35	KOR	O4	35	6시 15분까지	여섯 시 십오 분까지	time	knowledge	high	Native hour and Sino-Korean minutes; 까지 included.
+KOR-O4-54	KOR	O4	54	2터미널에	이 터미널에	terminal	knowledge	high	Sino-Korean label after printed 제; 에 included.
+KOR-O4-79	KOR	O4	79	7시 50분에	일곱 시 오십 분에	time	knowledge	high	Native hour and Sino-Korean minutes; 에 included.
+KOR-O4-156	KOR	O4	156	5시 30분	다섯 시 삼십 분	time	knowledge	high	Native hour and Sino-Korean minutes; 반 is another reading of thirty minutes.
+KOR-O6-39	KOR	O6	39	63번지에서	육십삼 번지에서	address	knowledge	high	Sino-Korean address number; 에서 included.
+KOR-O6-99	KOR	O6	99	3개월	삼 개월	count	knowledge	high	개월 takes Sino-Korean numerals.
+KOR-O8-30	KOR	O8	30	3주가	삼 주가	count	knowledge	medium	Same Sino-Korean week convention; native 세 주가 is also common.
+KOR-O8-61	KOR	O8	61	13일에	십삼 일에	date	knowledge	high	Sino-Korean day of month; 에 included.
+KOR-P0-63	KOR	P0	63	9시부터	아홉 시부터	time	knowledge	high	Native hour; 부터 included.
+KOR-P0-71	KOR	P0	71	5시까지	다섯 시까지	time	knowledge	high	Native hour; 까지 included.
+KOR-P2-4	KOR	P2	4	16번지로	십육 번지로	address	knowledge	high	Standard spelling 십육, pronounced 심뉵; 로 included.
+KOR-P3-22	KOR	P3	22	10상자와	열 상자와	count	knowledge	high	Native count with 상자; 와 included, rather than isolated 십.
+KOR-P3-33	KOR	P3	33	5세트	다섯 세트	count	knowledge	high	Native count with 세트, rather than isolated 오.
+KOR-P3-46	KOR	P3	46	3상자를	세 상자를	count	knowledge	high	Native attributive 세 with 상자; 를 included.
+KOR-P3-82	KOR	P3	82	16번지	십육 번지	address	knowledge	high	Standard spelling 십육, pronounced 심뉵.
+SPA-O3-187	SPA	O3	187	762 584	setecientos sesenta y dos, quinientos ochenta y cuatro	phone	knowledge	medium	Changed on 2026-10-11 by the blind check (adjudicated: took second (qwen)); first writer's reading was: siete seis dos cinco ocho cuatro. Separate telephone digits; triplet cardinals and one-plus-two grouping also occur.
+SPA-O6-123	SPA	O6	123	63	sesenta y tres	address	library	high	
+SPA-O8-138	SPA	O8	138	13	trece	date	library	high	
+SPA-P0-169	SPA	P0	169	9	las nueve	time	knowledge	medium	Brett, 2026-10-11 (adopting the external review): the first writer's reading restored: the criterion is the conventional spoken expansion, not what is printed (was token '9', reading 'nueve'). Changed on 2026-10-11 by the blind check (adjudicated: took second (qwen)); first writer's reading was: las nueve. Supplies the usual time article omitted in print; a literal reading may omit las.
+SPA-P0-186	SPA	P0	186	5	las cinco	time	knowledge	medium	Brett, 2026-10-11 (adopting the external review): the first writer's reading restored: the criterion is the conventional spoken expansion, not what is printed (was token '5', reading 'cinco'). Changed on 2026-10-11 by the blind check (adjudicated: took second (qwen)); first writer's reading was: las cinco. Same time-article convention.
+SPA-P3-239	SPA	P3	239	16	dieciséis	address	library	high	
+SPA-P3-267	SPA	P3	267	23	veintitrés	date	library	high	
+THA-O3-157	THA	O3	157	762	เจ็ดหกโท	phone	knowledge	high	Brett, 2026-10-11 (source check): telephone 2 read โท (TruePlookpanya Grade-3 page; สอง only in area or country codes) (was reading 'เจ็ดหกสอง'). Separate telephone digits, not a triplet cardinal.
+THA-O3-161	THA	O3	161	584	ห้าแปดสี่	phone	knowledge	high	Separate telephone digits, not a triplet cardinal.
+THA-O4-94	THA	O4	94	4	สี่	terminal	library	high	
+THA-O4-101	THA	O4	101	6.15 น.	หกนาฬิกาสิบห้านาที	time	knowledge	medium	Brett, 2026-10-11 (adopting the external review): span extended to take in the printed abbreviation, which the reading already voices as นาฬิกา (was token '6.15', reading 'หกนาฬิกาสิบห้านาที'). Written 24-hour convention; หกโมงสิบห้า is a colloquial alternative. Printed น. is not voiced again.
+THA-O4-134	THA	O4	134	7.50 น.	เจ็ดนาฬิกาห้าสิบนาที	time	knowledge	medium	Brett, 2026-10-11 (adopting the external review): span extended to take in the printed abbreviation, which the reading already voices as นาฬิกา (was token '7.50', reading 'เจ็ดนาฬิกาห้าสิบนาที'). Same 24-hour convention; เจ็ดโมงห้าสิบ is a colloquial alternative. Printed น. is not voiced again.
+THA-O4-283	THA	O4	283	5.30 น.	ห้านาฬิกาสามสิบนาที	time	knowledge	medium	Brett, 2026-10-11 (adopting the external review): span extended to take in the printed abbreviation, which the reading already voices as นาฬิกา (was token '5.30', reading 'ห้านาฬิกาสามสิบนาที'). Same 24-hour convention; ตีห้าครึ่ง is a colloquial alternative. Printed น. is not voiced again.
+THA-O6-71	THA	O6	71	63	หกสิบสาม	address	library	high	
+THA-O6-174	THA	O6	174	3	สาม	count	library	high	
+THA-O8-59	THA	O8	59	3	สาม	count	library	high	
+THA-O8-144	THA	O8	144	13	สิบสาม	date	library	high	
+THA-O8-172	THA	O8	172	1	หนึ่ง	count	library	high	
+THA-O9-58	THA	O9	58	62	หกสิบสอง	address	library	high	Street/soi number, not a count or time.
+THA-P0-124	THA	P0	124	9.00	เก้านาฬิกา	time	knowledge	medium	Same 24-hour convention; zero minutes need not be spoken. เก้าโมง is a colloquial alternative.
+THA-P0-129	THA	P0	129	17.00 น.	สิบเจ็ดนาฬิกา	time	knowledge	medium	Brett, 2026-10-11 (adopting the external review): span extended to take in the printed abbreviation, which the reading already voices as นาฬิกา (was token '17.00', reading 'สิบเจ็ดนาฬิกา'). Same 24-hour convention; zero minutes need not be spoken. ห้าโมงเย็น is a colloquial alternative.
+THA-P2-31	THA	P2	31	16	สิบหก	address	library	high	
+THA-P3-170	THA	P3	170	16	สิบหก	address	library	high	
+THA-P3-227	THA	P3	227	23	ยี่สิบสาม	date	library	high	
+TUR-O3-152	TUR	O3	152	762 584	yedi yüz altmış iki beş yüz seksen dört	phone	knowledge	medium	Printed triplets as cardinals; digit-by-digit reading also occurs. Standard spacing restored.
+TUR-O4-88	TUR	O4	88	6.15’de	altı on beşte	time	knowledge	high	Digital time with locative; spoken -te follows voiceless ş, despite printed ’de. Altıyı çeyrek geçe is another reading.
+TUR-O4-154	TUR	O4	154	7.50’de	yedi ellide	time	knowledge	high	Same digital-time convention, with locative.
+TUR-O4-332	TUR	O4	332	6.15’de	altı on beşte	time	knowledge	high	Same reading as the earlier 6.15’de; spoken suffix is -te.
+TUR-O6-68	TUR	O6	68	63	altmış üç	address	knowledge	high	Standard spelling separates numeral words, unlike the library output.
+TUR-O6-188	TUR	O6	188	3	üç	count	library	high	
+TUR-O8-78	TUR	O8	78	3	üç	count	library	high	
+TUR-O8-151	TUR	O8	151	13’ün	on üçün	date	knowledge	medium	Following printed de completes on üçünde; the source incorrectly separates this date ending.
+TUR-P0-24	TUR	P0	24	9’dan	dokuzdan	time	knowledge	high	Ablative -dan included.
+TUR-P0-36	TUR	P0	36	5’e	beşe	time	knowledge	high	Dative -e included.
+TUR-P2-11	TUR	P2	11	5.5	beş buçuk	address	knowledge	medium	Stop/landmark label five-and-a-half; literal decimal beş nokta beş is less likely here.
+TUR-P3-197	TUR	P3	197	30	otuz	date	library	high	
+TUR-P3-236	TUR	P3	236	16	on altı	address	knowledge	high	Standard spelling separates numeral words, unlike the library output.
+VIE-P2-47	VIE	P2	47	16	mười sáu	address	library	high	
+YUE-O1-6	YUE	O1	6	D	啲	other	knowledge	high	D is shorthand for 啲 (di1), not an alphabetic label.
+YUE-O1-63	YUE	O1	63	la	啦	other	knowledge	medium	Romanized final particle, laa1; laa3 is another possible intonation.
+YUE-O3-65	YUE	O3	65	762	七六二	phone	knowledge	high	Separate telephone digits, with 二 rather than 兩.
+YUE-O3-69	YUE	O3	69	584	五八四	phone	knowledge	high	Separate telephone digits.
+YUE-O6-22	YUE	O6	22	63	六十三	address	knowledge	high	
+YUE-P2-13	YUE	P2	13	300	三百	address	knowledge	high	
+YUE-P3-65	YUE	P3	65	23	二十三	date	knowledge	high	
+YUE-P8-49	YUE	P8	49	bing	乒	other	unsure	low	Approximate character for an impact sound, ping1; English-like bing (/bɪŋ/) is also possible. Exact realization is underdetermined.
+YUE-P8-54	YUE	P8	54	bang	嘭	other	unsure	low	Approximate door-impact sound, baang4; English-like bang (/bæŋ/) is also possible. Exact realization is underdetermined.
+YUE-P8-68	YUE	P8	68	o係	喺	other	knowledge	high	Brett, 2026-10-11 (adopting the external review): o係 recorded as one span read 喺 (hai2); the o has no spoken form of its own (was token 'o', reading ''). No independent sound: legacy o係 represents 喺 (hai2), with the following 係 carrying the syllable. Replacing o alone by 喺 would duplicate it.

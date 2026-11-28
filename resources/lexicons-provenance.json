@@ -1,0 +1,1570 @@
+{
+  "builder_sha256": "906f540d09b2b45076789801d052ff31b3cb80a5dc4cae55258e342161ab56a4",
+  "citation": "Ylonen, Tatu (2022). Wiktextract: Wiktionary as Machine-Readable Structured Data. LREC 2022, pp. 1317–1325.",
+  "citation_url": "https://aclanthology.org/2022.lrec-1.140/",
+  "dump_date": "2026-09-02",
+  "entry_url_template": "https://en.wiktionary.org/wiki/{word}",
+  "extract_date": "2026-10-03",
+  "index_base": 0,
+  "license": "CC BY-SA 4.0 and GFDL",
+  "resources": {
+    "cat_function_words.tsv": {
+      "builder_sha256": "906f540d09b2b45076789801d052ff31b3cb80a5dc4cae55258e342161ab56a4",
+      "excluded_entries": [
+        {
+          "category": "conjunctions",
+          "reason": "variable stress; project-lead decision 2026-10-10",
+          "word": "o"
+        }
+      ],
+      "input_sha256": "7ba30710ae9d0ad8c1a98e80a502779ef33b67d8f58a378cd8599a8c74ddaf7e",
+      "policy": "Module:ca-IPA unstressed_words table minus o; NFC-lowercase spelling match; homographs take the function-word reading; override isolation stress in CAT-B only",
+      "provenance": {
+        "citation": "Wiktionary contributors. Module:ca-IPA, revision 91037427 (2026-06-01).",
+        "citation_url": "https://en.wiktionary.org/w/index.php?title=Module:ca-IPA&oldid=91037427",
+        "license": "CC BY-SA 4.0",
+        "source": "English Wiktionary, Module:ca-IPA, unstressed_words table",
+        "source_revision": "91037427",
+        "source_revision_date": "2026-06-01",
+        "source_sha256": "7ba30710ae9d0ad8c1a98e80a502779ef33b67d8f58a378cd8599a8c74ddaf7e"
+      },
+      "rows": 53,
+      "sha256": "58244d52e1047e1ca862328ccec2112b79e19c27f8093b464985e2c37bce590a",
+      "table_words": 54,
+      "words": 53
+    },
+    "cmn_erhua.tsv": {
+      "category_members": 920,
+      "category_members_only_excluded_regional_pinyin": 38,
+      "category_members_with_unalignable_pinyin": 2,
+      "category_members_with_unalignable_pinyin_words": [
+        "一會兒……一會兒……",
+        "𰻞𰻞兒麵"
+      ],
+      "category_members_without_tagged_pinyin": 7,
+      "category_members_without_usable_pinyin": 47,
+      "category_members_without_usable_pinyin_words": [
+        "一會兒……一會兒……",
+        "下巴兒",
+        "作文本兒",
+        "光腳板兒",
+        "刀馬旦兒",
+        "刨花兒",
+        "單身漢兒",
+        "天花板兒",
+        "女貓兒",
+        "小干兒",
+        "小牛兒",
+        "小羊兒",
+        "小鴨兒",
+        "尿罐罐兒",
+        "巴壁虎兒",
+        "您兒",
+        "斗碗兒",
+        "新郎官兒",
+        "望遠鏡兒",
+        "木梳兒",
+        "松果兒",
+        "桂圓兒",
+        "桑果兒",
+        "檐老鼠兒",
+        "死疙瘩兒",
+        "瓶子蓋蓋兒",
+        "生日兒",
+        "筆筒筒兒",
+        "老闆兒",
+        "胡椒粉兒",
+        "胡豆兒",
+        "舅母兒",
+        "舌頭兒",
+        "草狗兒",
+        "菜板兒",
+        "蒼蠅兒",
+        "藕合色兒",
+        "表妹兒",
+        "長尾巴兒",
+        "雙雙兒",
+        "風箏兒",
+        "駕駛員兒",
+        "魚乾兒",
+        "魚泡兒",
+        "魚鉤兒",
+        "龍眼兒",
+        "𰻞𰻞兒麵"
+      ],
+      "forms": 2538,
+      "forms_with_multiple_positive_position_sets": 0,
+      "input_sha256": "696da3bc8c94f820a474b24402604a7a86f5fd35671f479bba5e10876939acbf",
+      "normalized_forms": 1932,
+      "policy": "generic/Standard Mandarin Pinyin; align characters; longest nonoverlapping match; variable default erhua (most positions, lexicographic tie-break)",
+      "rejected_alignments": [
+        {
+          "form": "一會兒……一會兒……",
+          "pinyin": "yìhuǐr...yìhuǐr.."
+        },
+        {
+          "form": "一會兒……一會兒……",
+          "pinyin": "yíhuìr...yíhuìr..."
+        },
+        {
+          "form": "一會兒……一會兒……",
+          "pinyin": "yīhuìr...yīhuìr..."
+        },
+        {
+          "form": "一會兒……一會兒……",
+          "pinyin": "yīhuǐr...yīhuǐr.."
+        },
+        {
+          "form": "今兒",
+          "pinyin": "genr¹"
+        },
+        {
+          "form": "今兒",
+          "pinyin": "ger¹"
+        },
+        {
+          "form": "僑巴兒",
+          "pinyin": "qiáobēr"
+        },
+        {
+          "form": "兒",
+          "pinyin": "ní"
+        },
+        {
+          "form": "兒",
+          "pinyin": "ní (ni²)"
+        },
+        {
+          "form": "兒媳婦",
+          "pinyin": "érxífer"
+        },
+        {
+          "form": "兒媳婦兒",
+          "pinyin": "érxífer"
+        },
+        {
+          "form": "兒齒",
+          "pinyin": "níchǐ"
+        },
+        {
+          "form": "八八兒",
+          "pinyin": "bābēr"
+        },
+        {
+          "form": "半夜兒",
+          "pinyin": "ban⁴ yueqr⁰ [Phonetic: ban⁴ yer⁰"
+        },
+        {
+          "form": "半夜兒",
+          "pinyin": "bānyueqr [Phonetic: bānyer"
+        },
+        {
+          "form": "半夜兒",
+          "pinyin": "bānyueqr^(→yer)"
+        },
+        {
+          "form": "又要馬兒好，又要馬兒不吃草",
+          "pinyin": "yòu yào mǎr bù chīcǎo"
+        },
+        {
+          "form": "又要馬兒好，又要馬兒不吃草",
+          "pinyin": "yòu yào mǎr bù chīcǎo [Phonetic: yòuyàomárhǎo"
+        },
+        {
+          "form": "又要馬兒好，又要馬兒不吃草",
+          "pinyin": "yòu yào mǎr hǎo"
+        },
+        {
+          "form": "又要馬兒好，又要馬兒不吃草",
+          "pinyin": "yòuyàomǎrbùchīcǎo"
+        },
+        {
+          "form": "告兒",
+          "pinyin": "gaor⁴"
+        },
+        {
+          "form": "噹噹兒車",
+          "pinyin": "diāngdiangrchē"
+        },
+        {
+          "form": "塔塔兒",
+          "pinyin": "tátǎér"
+        },
+        {
+          "form": "塔塔兒人",
+          "pinyin": "tátǎérrén"
+        },
+        {
+          "form": "嫁出去的女兒，潑出去的水",
+          "pinyin": "jià chūqù de nǚ'ér"
+        },
+        {
+          "form": "嫁出去的女兒，潑出去的水",
+          "pinyin": "pō chūqù de shuǐ"
+        },
+        {
+          "form": "孿伴兒",
+          "pinyin": "lüánbànr"
+        },
+        {
+          "form": "小女兒",
+          "pinyin": "xiáonǚér"
+        },
+        {
+          "form": "小娃兒",
+          "pinyin": "siao³ war²"
+        },
+        {
+          "form": "小娃兒",
+          "pinyin": "siǎowár"
+        },
+        {
+          "form": "小孩兒",
+          "pinyin": "siao³ hair² [Phonetic: siao³ her²"
+        },
+        {
+          "form": "小孩兒",
+          "pinyin": "siǎoháir [Phonetic: siǎohér"
+        },
+        {
+          "form": "小孩兒",
+          "pinyin": "siǎoháir^(→hér)"
+        },
+        {
+          "form": "小麻雀兒",
+          "pinyin": "siao³ ma² choqr⁵ [Phonetic: siao³ ma³ chor⁵"
+        },
+        {
+          "form": "小麻雀兒",
+          "pinyin": "siǎomácho̊qr [Phonetic: siǎomǎcho̊r"
+        },
+        {
+          "form": "小麻雀兒",
+          "pinyin": "siǎomácho̊qr^(→cho̊r)"
+        },
+        {
+          "form": "巴巴頭兒",
+          "pinyin": "ba¹ ba⁰ ter²"
+        },
+        {
+          "form": "床單兒",
+          "pinyin": "chuan² danr¹ [Phonetic: chuan² der¹"
+        },
+        {
+          "form": "房檐兒",
+          "pinyin": "fan² yenr² [Phonetic: fan² yer²"
+        },
+        {
+          "form": "房檐兒",
+          "pinyin": "fányénr [Phonetic: fányér"
+        },
+        {
+          "form": "房檐兒",
+          "pinyin": "fányénr^(→yér)"
+        },
+        {
+          "form": "扁豆兒",
+          "pinyin": "bien³ dour⁰ [Phonetic: bien³ der⁰"
+        },
+        {
+          "form": "扁豆兒",
+          "pinyin": "biěndour [Phonetic: biěnder"
+        },
+        {
+          "form": "扁豆兒",
+          "pinyin": "biěndour^(→der)"
+        },
+        {
+          "form": "早產兒",
+          "pinyin": "záochǎnér"
+        },
+        {
+          "form": "明兒",
+          "pinyin": "menr²"
+        },
+        {
+          "form": "明兒",
+          "pinyin": "mer²"
+        },
+        {
+          "form": "明兒個",
+          "pinyin": "menr² go⁰"
+        },
+        {
+          "form": "明兒個",
+          "pinyin": "mer² go⁰"
+        },
+        {
+          "form": "明兒個",
+          "pinyin": "ménr^(→mér)go"
+        },
+        {
+          "form": "明兒個",
+          "pinyin": "ménrgo [Phonetic: mérgo"
+        },
+        {
+          "form": "根兒",
+          "pinyin": "genr¹"
+        },
+        {
+          "form": "根兒",
+          "pinyin": "ger¹"
+        },
+        {
+          "form": "椅子背兒",
+          "pinyin": "yi³ zii⁰ beir⁴ [Phonetic: yi³ zii⁰ ber⁴"
+        },
+        {
+          "form": "椅子背兒",
+          "pinyin": "yǐziibēir [Phonetic: yǐziibēr"
+        },
+        {
+          "form": "椅子背兒",
+          "pinyin": "yǐziibēir^(→bēr)"
+        },
+        {
+          "form": "樹葉兒",
+          "pinyin": "shu¹ yer⁵"
+        },
+        {
+          "form": "樹葉兒",
+          "pinyin": "shu⁴ yer⁵"
+        },
+        {
+          "form": "樹葉兒",
+          "pinyin": "shūye̊r"
+        },
+        {
+          "form": "樹葉兒",
+          "pinyin": "shūye̊r [Phonetic: shùye̊r"
+        },
+        {
+          "form": "火車兒",
+          "pinyin": "ho² cher¹"
+        },
+        {
+          "form": "火車兒",
+          "pinyin": "ho³ cher¹"
+        },
+        {
+          "form": "火車兒",
+          "pinyin": "hǒchèr"
+        },
+        {
+          "form": "火車兒",
+          "pinyin": "hǒchèr [Phonetic: hóchèr"
+        },
+        {
+          "form": "猴兒",
+          "pinyin": "her²"
+        },
+        {
+          "form": "猴兒",
+          "pinyin": "hour²"
+        },
+        {
+          "form": "瓶蓋兒",
+          "pinyin": "pin² ger⁴"
+        },
+        {
+          "form": "甲種胎兒蛋白",
+          "pinyin": "jiázhǒngtāiérdànbái"
+        },
+        {
+          "form": "番茄兒",
+          "pinyin": "fan¹ qier⁰"
+        },
+        {
+          "form": "皇帝的女兒——不愁嫁",
+          "pinyin": "bùchóu jià"
+        },
+        {
+          "form": "皇帝的女兒——不愁嫁",
+          "pinyin": "huángdì de nǚ'ér"
+        },
+        {
+          "form": "眼白兒",
+          "pinyin": "yen³ beqr⁵ [Phonetic: yen³ ber⁵"
+        },
+        {
+          "form": "眼白兒",
+          "pinyin": "yěnbe̊qr [Phonetic: yěnbe̊r"
+        },
+        {
+          "form": "眼白兒",
+          "pinyin": "yěnbe̊qr^(→be̊r)"
+        },
+        {
+          "form": "碗兒",
+          "pinyin": "wanr³"
+        },
+        {
+          "form": "碗兒",
+          "pinyin": "wur²"
+        },
+        {
+          "form": "筷兒",
+          "pinyin": "kuair⁴"
+        },
+        {
+          "form": "筷兒",
+          "pinyin": "kur⁴"
+        },
+        {
+          "form": "筷兒筒",
+          "pinyin": "kuair⁴ ton³"
+        },
+        {
+          "form": "筷兒筒",
+          "pinyin": "kur⁴ ton³"
+        },
+        {
+          "form": "筷兒筒",
+          "pinyin": "kuāir^(→kūr)tǒn"
+        },
+        {
+          "form": "筷兒筒",
+          "pinyin": "kuāirtǒn [Phonetic: kūrtǒn"
+        },
+        {
+          "form": "紅豆兒",
+          "pinyin": "hon² dour⁰"
+        },
+        {
+          "form": "紅豆兒",
+          "pinyin": "hon³ der⁰"
+        },
+        {
+          "form": "紅豆兒",
+          "pinyin": "hóndour [Phonetic: hǒnder"
+        },
+        {
+          "form": "紅豆兒",
+          "pinyin": "hóndour^(→der)"
+        },
+        {
+          "form": "給……點兒顏色看",
+          "pinyin": "gěi...diǎnr yánsè kàn"
+        },
+        {
+          "form": "臉盆兒",
+          "pinyin": "lien³ penr² [Phonetic: lien³ per²"
+        },
+        {
+          "form": "臉盆兒",
+          "pinyin": "liěnpénr [Phonetic: liěnpér"
+        },
+        {
+          "form": "臉盆兒",
+          "pinyin": "liěnpénr^(→pér)"
+        },
+        {
+          "form": "蔥葉兒",
+          "pinyin": "con¹ yeqr⁵ [Phonetic: con¹ yir⁵"
+        },
+        {
+          "form": "蔥葉兒",
+          "pinyin": "cònye̊qr [Phonetic: cònyi̊r"
+        },
+        {
+          "form": "蔥葉兒",
+          "pinyin": "cònye̊qr^(→yi̊r)"
+        },
+        {
+          "form": "蛇兒",
+          "pinyin": "sher²"
+        },
+        {
+          "form": "蛋餃兒",
+          "pinyin": "dan⁴ jiaor³ [Phonetic: dan⁴ jiaor²"
+        },
+        {
+          "form": "蝴蝶兒",
+          "pinyin": "hu² dieqr⁵"
+        },
+        {
+          "form": "蝴蝶兒",
+          "pinyin": "hu³ der⁰"
+        },
+        {
+          "form": "蝴蝶兒",
+          "pinyin": "húdie̊qr [Phonetic: hǔder"
+        },
+        {
+          "form": "蝴蝶兒",
+          "pinyin": "húdie̊qr^(→der)"
+        },
+        {
+          "form": "話嘚啵兒",
+          "pinyin": "huàdēber"
+        },
+        {
+          "form": "豇豆兒",
+          "pinyin": "jian¹ dour⁰ [Phonetic: jian¹ der⁰"
+        },
+        {
+          "form": "豌豆兒",
+          "pinyin": "wan¹ dour⁰ [Phonetic: wan¹ der⁰"
+        },
+        {
+          "form": "阿婆不嫁女，哪得孫兒抱",
+          "pinyin": "nǎ dé sūn'ér bào"
+        },
+        {
+          "form": "阿婆不嫁女，哪得孫兒抱",
+          "pinyin": "nǎ dé sūn'ér bào [Phonetic: āpó bú jià nǚ"
+        },
+        {
+          "form": "阿婆不嫁女，哪得孫兒抱",
+          "pinyin": "āpó bù jià nǚ"
+        },
+        {
+          "form": "院兒",
+          "pinyin": "yuenr⁴"
+        },
+        {
+          "form": "院兒",
+          "pinyin": "yur⁴"
+        },
+        {
+          "form": "院兒",
+          "pinyin": "yuēnr [Phonetic: yūr"
+        },
+        {
+          "form": "院兒",
+          "pinyin": "yuēnr^(→yūr)"
+        },
+        {
+          "form": "靠背兒",
+          "pinyin": "kao⁴ beir⁴ [Phonetic: kao⁴ ber⁴"
+        },
+        {
+          "form": "靠背兒椅子",
+          "pinyin": "kao⁴ beir⁴ yi³ zii⁰ [Phonetic: kao⁴ ber⁴ yi³ zii⁰"
+        },
+        {
+          "form": "靠背兒椅子",
+          "pinyin": "kāobēir^(→bēr)yǐzii"
+        },
+        {
+          "form": "靠背兒椅子",
+          "pinyin": "kāobēiryǐzii [Phonetic: kāobēryǐzii"
+        },
+        {
+          "form": "鞋巴兒",
+          "pinyin": "xiéber"
+        },
+        {
+          "form": "頂針兒",
+          "pinyin": "din² zher¹"
+        },
+        {
+          "form": "頂針兒",
+          "pinyin": "din³ zhenr¹"
+        },
+        {
+          "form": "頂針兒",
+          "pinyin": "dǐnzhènr [Phonetic: dínzhèr"
+        },
+        {
+          "form": "頂針兒",
+          "pinyin": "dǐnzhènr^(→zhèr)"
+        },
+        {
+          "form": "養兒一百歲，長憂九十九",
+          "pinyin": "cháng yōu jiǔshíjiǔ"
+        },
+        {
+          "form": "養兒一百歲，長憂九十九",
+          "pinyin": "cháng yōu jiǔshíjiǔ [Phonetic: yǎngér yìbǎi suì"
+        },
+        {
+          "form": "養兒一百歲，長憂九十九",
+          "pinyin": "yǎngér yībǎi suì"
+        },
+        {
+          "form": "麻雀兒",
+          "pinyin": "ma² cueqr⁵"
+        },
+        {
+          "form": "麻雀兒",
+          "pinyin": "ma³ cur⁵"
+        },
+        {
+          "form": "麻雀兒",
+          "pinyin": "mácue̊qr [Phonetic: mǎcůr"
+        },
+        {
+          "form": "麻雀兒",
+          "pinyin": "mácue̊qr^(→cůr)"
+        },
+        {
+          "form": "龍生龍，鳳生鳳，老鼠的兒子會打洞",
+          "pinyin": "fèng shēng fèng"
+        },
+        {
+          "form": "龍生龍，鳳生鳳，老鼠的兒子會打洞",
+          "pinyin": "fèngshēngfèng"
+        },
+        {
+          "form": "龍生龍，鳳生鳳，老鼠的兒子會打洞",
+          "pinyin": "láoshǔdeérzihuìdǎdòng"
+        },
+        {
+          "form": "龍生龍，鳳生鳳，老鼠的兒子會打洞",
+          "pinyin": "lóng shēng lóng"
+        },
+        {
+          "form": "龍生龍，鳳生鳳，老鼠的兒子會打洞",
+          "pinyin": "lǎoshǔ de érzi huì dǎ dòng"
+        },
+        {
+          "form": "龍生龍，鳳生鳳，老鼠的兒子會打洞",
+          "pinyin": "lǎoshǔ de érzi huì dǎ dòng [Phonetic: lóngshēnglóng"
+        },
+        {
+          "form": "𰻞𰻞兒麵",
+          "pinyin": "biángbiángrmiàn"
+        }
+      ],
+      "rows": 3102,
+      "scanned_records": 327297,
+      "sha256": "2fe6690e7d012aca247454ba25eff4a5ea9eb5cc5f35ad5031601bb061f29690",
+      "variable_forms": 73
+    },
+    "ita_hiatus.tsv": {
+      "aligned_spellings": 1974,
+      "alignment_policy": "unique protected-vowel projection across all minimum-edit base-phone alignments; consonant anchors and e/ɛ, o/ɔ neutralization; reject ambiguity, missing vowels and nonadjacent nuclei",
+      "alignment_skips": [
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "-biosi"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "-biotico"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "agrate brianza"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "alba adriatica"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "alzate brianza"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "annone di brianza"
+        },
+        {
+          "main_ipa": "art͡ʃabːasia",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "arciabbazia"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "babbuino nero"
+        },
+        {
+          "main_ipa": "bmw",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "bmw"
+        },
+        {
+          "main_ipa": "kːnl",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "ccnl"
+        },
+        {
+          "main_ipa": "kfu",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "cfu"
+        },
+        {
+          "main_ipa": "t͡ʃasio",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "ciazio"
+        },
+        {
+          "main_ipa": "t͡ʃelːino",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "ciellino"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "colombi viaggiatori"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "colombo viaggiatore"
+        },
+        {
+          "main_ipa": "dandyizmi",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "dandyismi"
+        },
+        {
+          "main_ipa": "dandyizmo",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "dandyismo"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "discontinuità di mohorovičić"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "friuli-venezia giulia"
+        },
+        {
+          "main_ipa": "ɡanʎare",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "gangliare"
+        },
+        {
+          "main_ipa": "ʎokladi",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "gliocladi"
+        },
+        {
+          "main_ipa": "ʎokladio",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "gliocladio"
+        },
+        {
+          "main_ipa": "ʎoma",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "glioma"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "in perpetuum"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "in viaggio"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "isole juan fernández"
+        },
+        {
+          "main_ipa": "kyiv",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "kyiv"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "luigi d'oro"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "mare adriatico"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "otaria orsina delle juan fernandez"
+        },
+        {
+          "main_ipa": "pkto",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "pcto"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "piccione viaggiatore"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "piccioni viaggiatori"
+        },
+        {
+          "main_ipa": "pm",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "pm"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "rientrare in argomento"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "rientrare in gioco"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "rientrare in sé"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "rientrare nei ranghi"
+        },
+        {
+          "main_ipa": "st͡ʃabile",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciabile"
+        },
+        {
+          "main_ipa": "st͡ʃabilita",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciabilità"
+        },
+        {
+          "main_ipa": "st͡ʃafilo",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciafilo"
+        },
+        {
+          "main_ipa": "st͡ʃalpinizmo",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "scialpinismo"
+        },
+        {
+          "main_ipa": "st͡ʃalpinista",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "scialpinista"
+        },
+        {
+          "main_ipa": "st͡ʃalpinistiko",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "scialpinistico"
+        },
+        {
+          "main_ipa": "st͡ʃare",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciare"
+        },
+        {
+          "main_ipa": "st͡ʃata",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciata"
+        },
+        {
+          "main_ipa": "st͡ʃate",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciate"
+        },
+        {
+          "main_ipa": "st͡ʃati",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciati"
+        },
+        {
+          "main_ipa": "st͡ʃato",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciato"
+        },
+        {
+          "main_ipa": "st͡ʃatore",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciatore"
+        },
+        {
+          "main_ipa": "st͡ʃatorio",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciatorio"
+        },
+        {
+          "main_ipa": "st͡ʃatrit͡ʃe",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciatrice"
+        },
+        {
+          "main_ipa": "st͡ʃetːino",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciettino"
+        },
+        {
+          "main_ipa": "st͡ʃofilo",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciofilo"
+        },
+        {
+          "main_ipa": "st͡ʃoɡrafia",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciografia"
+        },
+        {
+          "main_ipa": "st͡ʃoɡrafiko",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciografico"
+        },
+        {
+          "main_ipa": "st͡ʃolina",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciolina"
+        },
+        {
+          "main_ipa": "st͡ʃolinare",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciolinare"
+        },
+        {
+          "main_ipa": "st͡ʃolinatore",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciolinatore"
+        },
+        {
+          "main_ipa": "st͡ʃolinatura",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "sciolinatura"
+        },
+        {
+          "main_ipa": "st͡ʃoviario",
+          "protected_pairs": [],
+          "status": "missing-or-different-protected-vowel",
+          "word": "scioviario"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "viaggi di nozze"
+        },
+        {
+          "main_ipa": "",
+          "protected_pairs": [],
+          "status": "not-an-exact-token",
+          "word": "viaggio di nozze"
+        }
+      ],
+      "builder_sha256": "78c2c388ba6079cea65cde5be09e917b271b128ad22f216273a3a1021f3c238a",
+      "form_words": 1338,
+      "g2p_missing_nucleus_limitations": [
+        {
+          "main_ipa": "aɡrobiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ˌa.ɡro.bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "agrobiologia"
+        },
+        {
+          "main_ipa": "aɡrobioteknolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ˌa.ɡro.bi.o.tek.no.loˈd͡ʒi.a/"
+          ],
+          "word": "agrobiotecnologia"
+        },
+        {
+          "main_ipa": "aɡrobioteknolod͡ʒe",
+          "wiktionary_ipa": [
+            "/ˌa.ɡro.bi.o.tek.no.loˈd͡ʒi.e/"
+          ],
+          "word": "agrobiotecnologie"
+        },
+        {
+          "main_ipa": "arkeobiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ˌar.ke.o.bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "archeobiologia"
+        },
+        {
+          "main_ipa": "art͡ʃabːasia",
+          "wiktionary_ipa": [
+            "/ar.ki.ab.batˈt͡si.a/"
+          ],
+          "word": "arciabbazia"
+        },
+        {
+          "main_ipa": "biolod͡ʒa",
+          "wiktionary_ipa": [
+            "/bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "biologia"
+        },
+        {
+          "main_ipa": "bioteknolod͡ʒa",
+          "wiktionary_ipa": [
+            "/bi.o.tek.no.loˈd͡ʒi.a/"
+          ],
+          "word": "biotecnologia"
+        },
+        {
+          "main_ipa": "bmw",
+          "wiktionary_ipa": [
+            "/biˌɛm.mevˈvu/",
+            "/biˌɛm.meˈvu/",
+            "/biˌɛnˈvu/",
+            "/biˌɛm.mevˈvu/",
+            "/biˌɛm.meˈvu/",
+            "/biˌɛnˈvu/"
+          ],
+          "word": "bmw"
+        },
+        {
+          "main_ipa": "kːnl",
+          "wiktionary_ipa": [
+            "/t͡ʃi.t͡ʃi.en.neˈɛl.le/"
+          ],
+          "word": "ccnl"
+        },
+        {
+          "main_ipa": "kfu",
+          "wiktionary_ipa": [
+            "/t͡ʃi.ef.feˈu/"
+          ],
+          "word": "cfu"
+        },
+        {
+          "main_ipa": "t͡ʃelːino",
+          "wiktionary_ipa": [
+            "/t͡ʃi.elˈli.no/",
+            "/t͡ʃi.elˈli.no/"
+          ],
+          "word": "ciellino"
+        },
+        {
+          "main_ipa": "eletːrobiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/eˌlɛt.tro.bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "elettrobiologia"
+        },
+        {
+          "main_ipa": "ɡanʎare",
+          "wiktionary_ipa": [
+            "/ɡan.ɡliˈa.re/"
+          ],
+          "word": "gangliare"
+        },
+        {
+          "main_ipa": "ʎokladi",
+          "wiktionary_ipa": [
+            "/ɡli.oˈkla.di/"
+          ],
+          "word": "gliocladi"
+        },
+        {
+          "main_ipa": "ʎoma",
+          "wiktionary_ipa": [
+            "/ɡliˈɔ.ma/"
+          ],
+          "word": "glioma"
+        },
+        {
+          "main_ipa": "inviataʎ",
+          "wiktionary_ipa": [
+            "/in.viˈa.taʎ.ʎi/"
+          ],
+          "word": "inviatagli"
+        },
+        {
+          "main_ipa": "inviatoʎ",
+          "wiktionary_ipa": [
+            "/in.viˈa.toʎ.ʎi/"
+          ],
+          "word": "inviatogli"
+        },
+        {
+          "main_ipa": "kyiv",
+          "wiktionary_ipa": [
+            "/ˈki.ji.u/"
+          ],
+          "word": "kyiv"
+        },
+        {
+          "main_ipa": "limnobiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ˌlim.no.bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "limnobiologia"
+        },
+        {
+          "main_ipa": "mariolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ma.ri.o.loˈd͡ʒi.a/"
+          ],
+          "word": "mariologia"
+        },
+        {
+          "main_ipa": "meteorobiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/meˌtɛ.o.ro.bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "meteorobiologia"
+        },
+        {
+          "main_ipa": "pkto",
+          "wiktionary_ipa": [
+            "/pi.t͡ʃi.tiˈo/",
+            "[pit‿ˌt͡ʃit‿tiˈɔ]"
+          ],
+          "word": "pcto"
+        },
+        {
+          "main_ipa": "pm",
+          "wiktionary_ipa": [
+            "/piˈɛm.me/"
+          ],
+          "word": "pm"
+        },
+        {
+          "main_ipa": "riafːoʎ",
+          "wiktionary_ipa": [
+            "/ri.afˈfɔʎ.ʎi/"
+          ],
+          "word": "riaffogli"
+        },
+        {
+          "main_ipa": "riafːoʎno",
+          "wiktionary_ipa": [
+            "/ri.afˈfɔʎ.ʎi.no/"
+          ],
+          "word": "riaffoglino"
+        },
+        {
+          "main_ipa": "rianimatolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ri.a.ni.ma.to.loˈd͡ʒi.a/"
+          ],
+          "word": "rianimatologia"
+        },
+        {
+          "main_ipa": "riekːoʎ",
+          "wiktionary_ipa": [
+            "/riˈɛk.koʎ.ʎi/"
+          ],
+          "word": "rieccogli"
+        },
+        {
+          "main_ipa": "st͡ʃabile",
+          "wiktionary_ipa": [
+            "/ʃiˈa.bi.le/"
+          ],
+          "word": "sciabile"
+        },
+        {
+          "main_ipa": "st͡ʃabilita",
+          "wiktionary_ipa": [
+            "/ʃi.a.bi.liˈta/"
+          ],
+          "word": "sciabilità"
+        },
+        {
+          "main_ipa": "st͡ʃafilo",
+          "wiktionary_ipa": [
+            "/ʃiˈa.fi.lo/"
+          ],
+          "word": "sciafilo"
+        },
+        {
+          "main_ipa": "st͡ʃalpinizmo",
+          "wiktionary_ipa": [
+            "/ʃi.al.piˈniz.mo/"
+          ],
+          "word": "scialpinismo"
+        },
+        {
+          "main_ipa": "st͡ʃalpinista",
+          "wiktionary_ipa": [
+            "/ʃi.al.piˈnis.ta/"
+          ],
+          "word": "scialpinista"
+        },
+        {
+          "main_ipa": "st͡ʃalpinistiko",
+          "wiktionary_ipa": [
+            "/ʃi.al.piˈnis.ti.ko/"
+          ],
+          "word": "scialpinistico"
+        },
+        {
+          "main_ipa": "st͡ʃare",
+          "wiktionary_ipa": [
+            "/ʃiˈa.re/"
+          ],
+          "word": "sciare"
+        },
+        {
+          "main_ipa": "st͡ʃata",
+          "wiktionary_ipa": [
+            "/ʃiˈa.ta/"
+          ],
+          "word": "sciata"
+        },
+        {
+          "main_ipa": "st͡ʃate",
+          "wiktionary_ipa": [
+            "/ʃiˈa.te/"
+          ],
+          "word": "sciate"
+        },
+        {
+          "main_ipa": "st͡ʃati",
+          "wiktionary_ipa": [
+            "/ʃiˈa.ti/"
+          ],
+          "word": "sciati"
+        },
+        {
+          "main_ipa": "st͡ʃato",
+          "wiktionary_ipa": [
+            "/ʃiˈa.to/"
+          ],
+          "word": "sciato"
+        },
+        {
+          "main_ipa": "st͡ʃatore",
+          "wiktionary_ipa": [
+            "/ʃi.aˈto.re/"
+          ],
+          "word": "sciatore"
+        },
+        {
+          "main_ipa": "st͡ʃatrit͡ʃe",
+          "wiktionary_ipa": [
+            "/ʃi.aˈtri.t͡ʃe/"
+          ],
+          "word": "sciatrice"
+        },
+        {
+          "main_ipa": "st͡ʃetːino",
+          "wiktionary_ipa": [
+            "/ʃi.etˈti.no/"
+          ],
+          "word": "sciettino"
+        },
+        {
+          "main_ipa": "st͡ʃofilo",
+          "wiktionary_ipa": [
+            "/ʃiˈɔ.fi.lo/"
+          ],
+          "word": "sciofilo"
+        },
+        {
+          "main_ipa": "st͡ʃoɡrafia",
+          "wiktionary_ipa": [
+            "/ʃi.o.ɡraˈfi.a/"
+          ],
+          "word": "sciografia"
+        },
+        {
+          "main_ipa": "st͡ʃoɡrafiko",
+          "wiktionary_ipa": [
+            "/ʃi.oˈɡra.fi.ko/"
+          ],
+          "word": "sciografico"
+        },
+        {
+          "main_ipa": "st͡ʃolina",
+          "wiktionary_ipa": [
+            "/ʃi.oˈli.na/",
+            "/ʃi.oˈli.na/"
+          ],
+          "word": "sciolina"
+        },
+        {
+          "main_ipa": "st͡ʃolinare",
+          "wiktionary_ipa": [
+            "/ʃi.o.liˈna.re/"
+          ],
+          "word": "sciolinare"
+        },
+        {
+          "main_ipa": "st͡ʃolinatore",
+          "wiktionary_ipa": [
+            "/ʃi.o.li.naˈto.re/"
+          ],
+          "word": "sciolinatore"
+        },
+        {
+          "main_ipa": "st͡ʃolinatura",
+          "wiktionary_ipa": [
+            "/ʃi.o.li.naˈtu.ra/"
+          ],
+          "word": "sciolinatura"
+        },
+        {
+          "main_ipa": "sofiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/so.fi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "sofiologia"
+        },
+        {
+          "main_ipa": "xenobiolod͡ʒa",
+          "wiktionary_ipa": [
+            "/ˌksɛ.no.bi.o.loˈd͡ʒi.a/"
+          ],
+          "word": "xenobiologia"
+        }
+      ],
+      "input_sha256": "c8dd240dfc52be7c01d80d4c33075dc982a6314c1a4b9abf8bf3e75a0843937d",
+      "lemma_form_overlap": 4,
+      "lemma_words": 1527,
+      "main_g2p": {
+        "settings": {},
+        "tool": "epitran",
+        "version": "1.35.3",
+        "voice": "ita-Latn"
+      },
+      "missing_verb_forms_without_own_ipa": {
+        "riaprire": [
+          "riaperse",
+          "riapersero",
+          "riapersi",
+          "riaperto",
+          "riapra",
+          "riapre",
+          "riaprendo",
+          "riaprente",
+          "riapri",
+          "riapriamo",
+          "riapriate",
+          "riaprii",
+          "riaprimmo",
+          "riaprirai",
+          "riapriranno",
+          "riaprirebbe",
+          "riaprirebbero",
+          "riaprirei",
+          "riapriremmo",
+          "riapriremo",
+          "riaprireste",
+          "riapriresti",
+          "riaprirete",
+          "riaprirono",
+          "riaprirà",
+          "riaprirò",
+          "riaprisse",
+          "riaprissero",
+          "riaprissi",
+          "riaprissimo",
+          "riapriste",
+          "riapristi",
+          "riaprite",
+          "riapriva",
+          "riaprivamo",
+          "riaprivano",
+          "riaprivate",
+          "riaprivi",
+          "riaprivo",
+          "riapro",
+          "riaprono",
+          "riaprì"
+        ],
+        "riunire": [
+          "riunendo",
+          "riunente",
+          "riuniamo",
+          "riuniate",
+          "riunii",
+          "riunimmo",
+          "riunirai",
+          "riuniranno",
+          "riunirebbe",
+          "riunirebbero",
+          "riunirei",
+          "riuniremmo",
+          "riuniremo",
+          "riunireste",
+          "riuniresti",
+          "riunirete",
+          "riunirono",
+          "riunirà",
+          "riunirò",
+          "riunisca",
+          "riuniscano",
+          "riunisce",
+          "riunisci",
+          "riunisco",
+          "riuniscono",
+          "riunisse",
+          "riunissero",
+          "riunissi",
+          "riunissimo",
+          "riuniste",
+          "riunisti",
+          "riunite",
+          "riuniva",
+          "riunivamo",
+          "riunivano",
+          "riunivate",
+          "riunivi",
+          "riunivo",
+          "riunì"
+        ],
+        "riuscire": [
+          "riesca",
+          "riescano",
+          "riescono",
+          "riuscendo",
+          "riuscente",
+          "riusciamo",
+          "riusciate",
+          "riuscimmo",
+          "riuscirai",
+          "riusciranno",
+          "riuscirebbe",
+          "riuscirebbero",
+          "riuscirei",
+          "riusciremmo",
+          "riusciremo",
+          "riuscireste",
+          "riusciresti",
+          "riuscirete",
+          "riuscirono",
+          "riuscirà",
+          "riuscirò",
+          "riuscisse",
+          "riuscissero",
+          "riuscissi",
+          "riuscissimo",
+          "riusciste",
+          "riuscisti",
+          "riuscite",
+          "riusciva",
+          "riuscivamo",
+          "riuscivano",
+          "riuscivate",
+          "riuscivi",
+          "riuscivo",
+          "riuscì"
+        ]
+      },
+      "non_single_token_entries": [
+        "-biosi",
+        "-biotico",
+        "-uoso",
+        "agrate brianza",
+        "aiello del friuli",
+        "alba adriatica",
+        "alzate brianza",
+        "annone di brianza",
+        "babbuino nero",
+        "colombi viaggiatori",
+        "colombo viaggiatore",
+        "discontinuità di mohorovičić",
+        "friuli-venezia giulia",
+        "in perpetuum",
+        "in viaggio",
+        "isole juan fernández",
+        "kuala lumpur",
+        "luigi d'oro",
+        "mare adriatico",
+        "molestia sessuale",
+        "otaria orsina delle juan fernandez",
+        "piccione viaggiatore",
+        "piccioni viaggiatori",
+        "ravioli sardi",
+        "rientrare in argomento",
+        "rientrare in gioco",
+        "rientrare in sé",
+        "rientrare nei ranghi",
+        "viaggi di nozze",
+        "viaggio di nozze",
+        "viola d'amore",
+        "viola da braccio",
+        "viola da gamba",
+        "viole da braccio",
+        "viole da gamba"
+      ],
+      "policy": "syllable break (dot or stress mark) after an unstressed i/u before a vowel; no generated inflections; counters protect a pair only if every pronunciation of the spelling has it",
+      "previous_unanimous_spellings": 2039,
+      "removed_boundary_inclusions": [
+        "agli occhi di",
+        "ti amo"
+      ],
+      "rows": 4495,
+      "scanned_records": 623702,
+      "sha256": "2c764434e478a1472880879b01990e4a8dde9c9d46c7a179ce23bb5113094fca",
+      "unanimous_spellings": 2037,
+      "variable_words": 832,
+      "verb_forms_with_own_ipa_but_no_qualifying_dot": {
+        "riaprire": [],
+        "riunire": [],
+        "riuscire": []
+      },
+      "words": 2861
+    }
+  },
+  "source": "English Wiktionary, Wiktextract language extracts"
+}
